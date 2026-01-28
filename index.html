@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lev Smolsky — Student • Developer • Researcher</title>
+    <meta name="description" content="Personal website of Lev Smolsky. Founder of CoiLearn, Full Stack Engineer at Mantis AI, and creator of things.">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    
+    <link rel="stylesheet" href="style.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        mono: ['JetBrains Mono', 'monospace'],
+                    },
+                    colors: {
+                        primary: '#000000',
+                        secondary: '#ffffff',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-white text-black font-mono antialiased selection:bg-black selection:text-white">
+
+    <site-header></site-header>
+    
+    <main class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+        
+        <!-- Hero Section -->
+        <section id="about" class="mb-24 border-4 border-black p-8 sm:p-12 relative overflow-hidden">
+            <div class="absolute top-0 right-0 bg-black text-white px-4 py-1 text-sm font-bold">EST. 2027</div>
+            
+            <div class="flex flex-col md:flex-row gap-8 items-start">
+                <div class="w-32 h-32 md:w-48 md:h-48 border-4 border-black shrink-0 bg-gray-100 overflow-hidden">
+                    <img src="https://www.coilearn.com/me.jpg" 
+                         alt="Lev Smolsky" 
+                         class="w-full h-full object-cover grayscale contrast-125 hover:grayscale-0 transition-all duration-500"
+                         onerror="this.src='https://static.photos/monochrome/400x400/1'">
+                </div>
+                
+                <div class="flex-1">
+                    <h1 class="text-4xl sm:text-6xl font-bold mb-4 tracking-tight uppercase leading-none">Lev<br>Smolsky</h1>
+                    <p class="text-lg sm:text-xl mb-6 leading-relaxed border-l-4 border-black pl-4">
+                        Student • Developer • Researcher • Watchmaker<br>
+                        Newton South HS '27 • Building <a href="https://www.coilearn.com/" class="underline hover:bg-black hover:text-white px-1 transition-colors">CoiLearn</a> & <a href="https://www.thryftstore.com/" class="underline hover:bg-black hover:text-white px-1 transition-colors">Thryft</a>
+                    </p>
+                    
+                    <div class="flex flex-wrap gap-3 text-sm">
+                        <a href="mailto:smolsky.lev@gmail.com" class="border-2 border-black px-4 py-2 hover:bg-black hover:text-white transition-colors inline-flex items-center gap-2 font-bold">
+                            <i data-feather="mail" class="w-4 h-4"></i> smolsky.lev@gmail.com
+                        </a>
+                        <a href="https://github.com/levtechs" class="border-2 border-black px-4 py-2 hover:bg-black hover:text-white transition-colors inline-flex items-center gap-2 font-bold">
+                            <i data-feather="github" class="w-4 h-4"></i> GitHub
+                        </a>
+                        <a href="https://linkedin.com/in/lev-smolsky-0427972a5/" class="border-2 border-black px-4 py-2 hover:bg-black hover:text-white transition-colors inline-flex items-center gap-2 font-bold">
+                            <i data-feather="linkedin" class="w-4 h-4"></i> LinkedIn
+                        </a>
+                    </div>
+                </div>
+            </div>
+</section>
+
+        <!-- Education & Recognition Grid -->
+        <section class="mb-24 grid grid-cols-1 md:grid-cols-2 gap-8">
+            <div class="border-4 border-black p-6 bg-white">
+                <h2 class="text-2xl font-bold mb-4 uppercase tracking-wide border-b-4 border-black pb-2">Academic</h2>
+                <div class="space-y-3">
+                    <div class="flex justify-between items-baseline border-b-2 border-gray-200 pb-2">
+                        <span class="font-bold">Newton South High School</span>
+                        <span class="text-sm">Class of 2027</span>
+                    </div>
+                    <p class="text-sm leading-relaxed">
+                        <strong>GPA:</strong> 3.9 Unweighted<br>
+                        <strong>Advanced Coursework:</strong> Multi-variable Calculus (MIT 18.02), Linear Algebra (MIT 18.06), Physics Mechanics & E&M (MIT 8.01, 8.02)
+                    </p>
+                    <div class="mt-4 text-sm">
+                        <strong>Activities:</strong> DECA (2x State Qualifier), FRead (Head of Expansion), ACSL Club
+                    </div>
+                </div>
+            </div>
+            
+            <div class="border-4 border-black p-6 bg-white">
+                <h2 class="text-2xl font-bold mb-4 uppercase tracking-wide border-b-4 border-black pb-2">Recognition</h2>
+                <ul class="space-y-3 text-sm">
+                    <li class="flex gap-3">
+                        <span class="font-bold shrink-0">[001]</span>
+                        <span>Math Kangaroo: 15th National (2023), 1st National (2018)</span>
+                    </li>
+                    <li class="flex gap-3">
+                        <span class="font-bold shrink-0">[002]</span>
+                        <span>HubSpot Inbound Sales Certified</span>
+                    </li>
+                    <li class="flex gap-3">
+                        <span class="font-bold shrink-0">[003]</span>
+                        <span>DECA State Qualifier (2x)</span>
+                    </li>
+                    <li class="flex gap-3">
+                        <span class="font-bold shrink-0">[004]</span>
+                        <span>Film Director: Annual short film premiered to 100+ viewers</span>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Professional Experience -->
+        <section id="experience" class="mb-24">
+            <div class="flex items-center gap-4 mb-8 border-b-4 border-black pb-4">
+                <h2 class="text-3xl font-bold uppercase tracking-wide">Experience</h2>
+                <span class="text-sm bg-black text-white px-3 py-1 font-bold">RECENT</span>
+            </div>
+            
+            <div class="space-y-8">
+                <experience-item 
+                    title="Full Stack Engineer & Researcher"
+                    company="Mantis AI"
+                    period="Summer 2025"
+                    location="Cambridge, MA"
+                    details='[
+                        "Architected complete overhaul of Reader & Summarization Panel (React → Django REST)",
+                        "Eliminated critical security vulnerabilities by migrating exposed OpenAI/VoiceRSS API keys to secure backend proxies",
+                        "Conducted independent research on 15+ dimensionality reduction pipelines (UMAP/PCA); implemented multi-stage UMAP improving stability metrics",
+                        "Led \"Add Point\" feature initiative managing team of 5 interns across frontend/backend",
+                        "Delivered 2000+ lines frontend, 500+ backend; 21st in meeting contributions"
+                    ]'>
+                </experience-item>
+
+                <experience-item 
+                    title="Founder & Lead Developer"
+                    company="Coi Learn"
+                    link="https://www.coilearn.com/"
+                    period="2025 — Present"
+                    location="Newton, MA"
+                    details='[
+                        "AI-powered collaborative learning platform serving 100+ active users",
+                        "Stack: Next.js, React, Firestore, Gemini API (fully open source)",
+                        "Currently establishing official partnerships with school districts",
+                        "Implemented modular React/NextJS architecture with hardened security posture"
+                    ]'>
+                </experience-item>
+
+                <experience-item 
+                    title="Cofounder & Lead Developer"
+                    company="Thryft Store"
+                    link="https://www.thryftstore.com/"
+                    period="2026 — Present"
+                    location="Remote"
+                    details='[
+                        "Student marketplace for buying and selling items on campus with verified student accounts",
+                        "Built with Next.js 16, React 19, Firebase (Auth, Firestore, Storage), and TypeScript 5",
+                        "Features include category filtering (clothes, textbooks, tech, furniture), messaging system, and dark mode",
+                        "Implemented secure Firebase architecture with image uploads, real-time chat, and responsive design"
+                    ]'>
+                </experience-item>
+
+                <experience-item 
+                    title="Writer & Editor"
+                    company="Bricks For The Blind"
+                    link="https://bricksfortheblind.org/instructions/statue-of-liberty-screen-reader-instructions/"
+                    period="2022"
+                    location="Nonprofit"
+                    details='[
+                        "Authored accessible LEGO instructions for 5,000+ pieces across 10 major sets",
+                        "Enabled blind and visually impaired builders to construct complex models for first time",
+                        "Supported worldwide nonprofit distribution; raised funds via custom teddy bear initiative"
+                    ]'>
+                </experience-item>
+            </div>
+        </section>
+
+        <!-- Projects Grid -->
+        <section id="projects" class="mb-24">
+            <div class="flex items-center gap-4 mb-8 border-b-4 border-black pb-4">
+                <h2 class="text-3xl font-bold uppercase tracking-wide">Selected Work</h2>
+                <a href="https://github.com/levtechs" class="text-sm border-2 border-black px-3 py-1 hover:bg-black hover:text-white transition-colors">View All →</a>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <project-card 
+                    title="CoiLearn Platform"
+                    link="https://www.coilearn.com/"
+                    status="LIVE"
+                    tech="Next.js • React • Firestore • Gemini API"
+                    description="AI tutor with collaborative projects, quizzes, and courses. Scaled to 100+ users. Currently integrating with school districts.">
+                </project-card>
+
+                <project-card 
+                    title="Thryft Store"
+                    link="https://www.thryftstore.com/"
+                    status="LIVE"
+                    tech="Next.js 16 • React 19 • Firebase • TypeScript 5"
+                    description="Student marketplace for campus buying/selling. Features verified student accounts, category filtering, messaging, and dark mode with responsive design.">
+                </project-card>
+
+                <project-card 
+                    title="Mantis UMAP Research"
+                    link="https://github.com/levtechs"
+                    status="RESEARCH"
+                    tech="Python • UMAP • PCA • SciPy"
+                    description="Benchmarked 15+ dimensionality reduction pipelines. Implemented multi-stage UMAP replacing single-stage default.">
+                </project-card>
+
+                <project-card 
+                    title="YouTube Educational"
+                    link="https://www.youtube.com/channel/UCQK5boRajZMbuvGwXXdFM_Q"
+                    status="CONTENT"
+                    tech="Video • Education • LEGO Technic"
+                    description="160,000+ views across 25 videos. Mechanical design demonstrations and educational content creation.">
+                </project-card>
+            </div>
+        </section>
+        <!-- Technical Skills -->
+        <section class="mb-24 border-4 border-black p-8 bg-white">
+            <h2 class="text-2xl font-bold mb-8 uppercase tracking-wide border-b-4 border-black pb-2">Technical Arsenal</h2>
+            
+            <div class="space-y-8">
+                <!-- Core Stack -->
+                <div>
+                    <h3 class="text-sm font-bold uppercase tracking-wider mb-3 text-gray-600">Core Stack</h3>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="skill-tag">TypeScript</span>
+                        <span class="skill-tag">Python</span>
+                        <span class="skill-tag">React</span>
+                        <span class="skill-tag">Next.js</span>
+                        <span class="skill-tag">Django</span>
+                        <span class="skill-tag">REST APIs</span>
+                        <span class="skill-tag">Node.js</span>
+                    </div>
+                </div>
+                
+                <!-- AI & Data -->
+                <div>
+                    <h3 class="text-sm font-bold uppercase tracking-wider mb-3 text-gray-600">AI & Data</h3>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="skill-tag">Gemini API</span>
+                        <span class="skill-tag">OpenAI</span>
+                        <span class="skill-tag">UMAP</span>
+                        <span class="skill-tag">PCA</span>
+                        <span class="skill-tag">NumPy</span>
+                        <span class="skill-tag">Pandas</span>
+                        <span class="skill-tag">SciPy</span>
+                        <span class="skill-tag">PyTorch</span>
+                    </div>
+                </div>
+                
+                <!-- Infrastructure & Tools -->
+                <div>
+                    <h3 class="text-sm font-bold uppercase tracking-wider mb-3 text-gray-600">Infrastructure & Tools</h3>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="skill-tag">Firestore</span>
+                        <span class="skill-tag">Git/Github</span>
+                        <span class="skill-tag">Vercel</span>
+                        <span class="skill-tag">Docker</span>
+                        <span class="skill-tag">Linux</span>
+                        <span class="skill-tag">Security Hardening</span>
+                    </div>
+                </div>
+                
+                <!-- Creative -->
+                <div>
+                    <h3 class="text-sm font-bold uppercase tracking-wider mb-3 text-gray-600">Creative</h3>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="skill-tag">UI/UX Design</span>
+                        <span class="skill-tag">Canva</span>
+                        <span class="skill-tag">Video Production</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="mt-10 pt-8 border-t-2 border-black grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div>
+                    <h3 class="text-sm font-bold uppercase tracking-wider mb-3">Languages</h3>
+                    <ul class="space-y-2 text-sm">
+                        <li class="flex justify-between max-w-xs">
+                            <span>English</span>
+                            <span class="text-gray-600">Native</span>
+                        </li>
+                        <li class="flex justify-between max-w-xs">
+                            <span>Russian</span>
+                            <span class="text-gray-600">Native</span>
+                        </li>
+                        <li class="flex justify-between max-w-xs">
+                            <span>Spanish</span>
+                            <span class="text-gray-600">Intermediate</span>
+                        </li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-sm font-bold uppercase tracking-wider mb-3">Beyond Code</h3>
+                    <ul class="space-y-2 text-sm">
+                        <li>Mechanical watch design & repair</li>
+                        <li>Whitewater kayaking (8 years)</li>
+                        <li>Classical & electric guitar</li>
+                        <li>LEGO engineering</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+<!-- Contact -->
+        <section id="contact" class="text-center border-4 border-black p-12 bg-black text-white relative overflow-hidden">
+            <div class="absolute inset-0 opacity-10 pointer-events-none" style="background-image: repeating-linear-gradient(0deg, transparent, transparent 2px, #fff 2px, #fff 4px);"></div>
+            
+            <h2 class="text-3xl sm:text-4xl font-bold mb-4 uppercase relative z-10">Let's Build Something</h2>
+            <p class="mb-8 text-lg relative z-10">(617) 505-8423 • smolsky.lev@gmail.com</p>
+            
+            <div class="flex flex-wrap justify-center gap-4 relative z-10">
+                <a href="https://github.com/levtechs" class="border-2 border-white px-6 py-3 hover:bg-white hover:text-black transition-colors font-bold uppercase text-sm tracking-wider">
+                    GitHub
+                </a>
+                <a href="https://x.com/levtechs" class="border-2 border-white px-6 py-3 hover:bg-white hover:text-black transition-colors font-bold uppercase text-sm tracking-wider">
+                    X/Twitter
+                </a>
+                <a href="https://linkedin.com/in/lev-smolsky-0427972a5/" class="border-2 border-white px-6 py-3 hover:bg-white hover:text-black transition-colors font-bold uppercase text-sm tracking-wider">
+                    LinkedIn
+                </a>
+                <a href="mailto:smolsky.lev@gmail.com" class="border-2 border-white px-6 py-3 hover:bg-white hover:text-black transition-colors font-bold uppercase text-sm tracking-wider">
+                    Email
+                </a>
+            </div>
+        </section>
+
+    </main>
+
+    <site-footer></site-footer>
+
+    <script src="components/site-header.js"></script>
+    <script src="components/experience-item.js"></script>
+    <script src="components/project-card.js"></script>
+    <script src="components/site-footer.js"></script>
+    <script src="script.js"></script>
+
+</body>
+</html>

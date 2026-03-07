@@ -6,7 +6,7 @@ High school student building AI-powered learning platforms and conducting machin
 
 ---
 
-## 🚀 What I'm Building
+## What I'm Building
 
 ### [CoiLearn](https://www.coilearn.com/) 
 *AI-powered collaborative learning platform*
@@ -22,7 +22,7 @@ High school student building AI-powered learning platforms and conducting machin
 
 ---
 
-## 💼 Professional Experience
+## Professional Experience
 
 **Full Stack Engineer & Researcher** @ Mantis AI  
 *Summer 2025 • Cambridge, MA*
@@ -39,7 +39,10 @@ High school student building AI-powered learning platforms and conducting machin
 
 ---
 
-## 🔬 Research & Technical Work
+## Research & Technical Work
+
+**MIT PRIMES '26**
+- Bioinformatics research under Prof. Alterovitz
 
 **Machine Learning Research**
 - Benchmarking 15+ dimensionality reduction pipelines (UMAP/PCA)
@@ -54,7 +57,7 @@ High school student building AI-powered learning platforms and conducting machin
 
 ---
 
-## 🎓 Education
+## Education
 
 **Newton South High School** • Class of 2027
 - GPA: 3.9 Unweighted
@@ -63,7 +66,7 @@ High school student building AI-powered learning platforms and conducting machin
 
 ---
 
-## 🏆 Recognition
+## Recognition
 
 - Math Kangaroo: 15th National (2023), 1st National (2018)
 - HubSpot Inbound Sales Certified
@@ -72,7 +75,7 @@ High school student building AI-powered learning platforms and conducting machin
 
 ---
 
-## 📹 Content Creation
+## Content Creation
 
 **YouTube Educational Channel**
 - 160,000+ views across 25 videos
@@ -81,7 +84,7 @@ High school student building AI-powered learning platforms and conducting machin
 
 ---
 
-## 🌟 Beyond Code
+## Beyond Code
 
 **Languages:** English (Native), Russian (Native), Spanish (Intermediate)
 
@@ -93,12 +96,8 @@ High school student building AI-powered learning platforms and conducting machin
 
 ---
 
-## 📧 Let's Connect
+## Let's Connect
 
 - **GitHub:** [levtechs](https://github.com/levtechs)
 - **LinkedIn:** [lev-smolsky](https://linkedin.com/in/lev-smolsky-0427972a5/)
 - **X/Twitter:** [@levtechs](https://x.com/levtechs)
-
----
-
-*Always building, always learning.*

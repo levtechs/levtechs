@@ -1,7 +1,33 @@
 #!/usr/bin/env bash
-# Count total lines of code contributed by levtechs across all repos.
+# Count total lines of code contributed by a GitHub user across all repos.
+# Usage:
+#   ./count_contributions.sh              # uses gh auth user
+#   ./count_contributions.sh <username>   # uses provided username
+#
+# One-liner:
+#   curl -sL https://raw.githubusercontent.com/levtechs/levtechs/main/count_contributions.sh | bash
+#   curl -sL https://raw.githubusercontent.com/levtechs/levtechs/main/count_contributions.sh | bash -s -- <username>
+#
+# Requirements: gh (GitHub CLI, authenticated), jq
 
-USERNAME="levtechs"
+# Check dependencies
+for cmd in gh jq; do
+  if ! command -v "$cmd" &>/dev/null; then
+    echo "Error: '$cmd' is required but not installed." >&2
+    exit 1
+  fi
+done
+
+if [ -n "${1:-}" ]; then
+  USERNAME="$1"
+else
+  USERNAME=$(gh api user --jq '.login' 2>/dev/null || true)
+  if [ -z "$USERNAME" ]; then
+    echo "Error: No username provided and 'gh' is not authenticated." >&2
+    echo "Usage: $0 <github-username>" >&2
+    exit 1
+  fi
+fi
 
 # -- Collect all unique repos --
 REPOS_RAW=$(mktemp)
